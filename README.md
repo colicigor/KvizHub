@@ -144,3 +144,5 @@ npm test
 ## Licenca
 
 Ovaj projekat je kreiran za edukacijske svrhe.
+
+<!-- dodao readme fajl -->
