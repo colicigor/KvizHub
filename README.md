@@ -156,3 +156,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao React frontend -->
 
 <!-- povezao frontend i backend -->
+
+<!-- postavio Entity Framework i SQLite bazu -->
