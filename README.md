@@ -152,3 +152,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- postavio .gitignore -->
 
 <!-- dodao .NET backend projekat -->
+
+<!-- dodao React frontend -->
