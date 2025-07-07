@@ -148,3 +148,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao readme fajl -->
 
 <!-- napravio osnovnu strukturu projekta -->
+
+<!-- postavio .gitignore -->
