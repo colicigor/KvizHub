@@ -154,3 +154,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao .NET backend projekat -->
 
 <!-- dodao React frontend -->
+
+<!-- povezao frontend i backend -->
