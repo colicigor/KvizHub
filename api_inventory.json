@@ -1,0 +1,35 @@
+{
+  "endpoints": {
+    "auth": {
+      "POST /api/auth/register": "User registration with BCrypt hashing",
+      "POST /api/auth/login": "User login returns JWT token"
+    },
+    "quizzes": {
+      "GET /api/quizzes": "List quizzes with filters (category, difficulty, search)",
+      "GET /api/quizzes/{id}": "Get quiz details",
+      "POST /api/quizzes/{id}/start": "Start quiz attempt (auth required)",
+      "POST /api/attempts/{id}/submit": "Submit quiz answers (auth required)"
+    },
+    "user_results": {
+      "GET /api/me/results": "Get user's quiz history (auth required)",
+      "GET /api/me/results/{id}": "Get detailed result for specific attempt (auth required)"
+    },
+    "leaderboard": {
+      "GET /api/leaderboard": "Global leaderboard with optional filters (quizId, period)"
+    },
+    "admin": {
+      "GET /api/admin/categories": "List all categories (admin auth required)",
+      "GET /api/quizzes/admin": "List all quizzes with full details (admin auth required)",
+      "GET /api/admin/results": "List all user results (admin auth required)"
+    }
+  },
+  "authentication": {
+    "method": "JWT Bearer token",
+    "algorithm": "HS256",
+    "validation": "Issuer, Audience, Lifetime, SigningKey"
+  },
+  "security": {
+    "password_hashing": "BCrypt",
+    "protected_routes": "All user-specific and admin routes require authentication"
+  }
+}

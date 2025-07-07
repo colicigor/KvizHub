@@ -1,0 +1,47 @@
+# KvizHub API Routes
+
+## Controllers Found:
+- AuthController.cs
+- QuizzesController.cs  
+- AttemptsController.cs
+- MeController.cs
+- LeaderboardController.cs
+- Admin/CategoriesController.cs
+- Admin/ResultsController.cs
+
+## HTTP Methods by Controller:
+
+### AuthController
+- POST /api/auth/register
+- POST /api/auth/login
+
+### QuizzesController  
+- GET /api/quizzes
+- GET /api/quizzes/{id}
+- POST /api/quizzes/{id}/start
+- GET /api/quizzes/admin (admin)
+- POST /api/quizzes/admin (admin)
+- PUT /api/quizzes/admin/{id} (admin)
+- DELETE /api/quizzes/admin/{id} (admin)
+
+### AttemptsController
+- POST /api/attempts/{id}/submit
+
+### MeController
+- GET /api/me
+- GET /api/me/results
+- GET /api/me/results/{id}
+
+### LeaderboardController
+- GET /api/leaderboard
+
+### Admin/CategoriesController
+- GET /api/admin/categories
+- POST /api/admin/categories
+- PUT /api/admin/categories/{id}
+- DELETE /api/admin/categories/{id}
+
+### Admin/ResultsController
+- GET /api/admin/results
+- GET /api/admin/results/{id}
+- GET /api/admin/stats
