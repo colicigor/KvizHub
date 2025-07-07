@@ -150,3 +150,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- napravio osnovnu strukturu projekta -->
 
 <!-- postavio .gitignore -->
+
+<!-- dodao .NET backend projekat -->
