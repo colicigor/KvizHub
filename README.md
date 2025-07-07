@@ -1,0 +1,146 @@
+# KvizHub
+
+Aplikacija za rješavanje kvizova sa ulogama korisnik i admin. Omogućava registraciju korisnika, rješavanje kvizova sa vremenskim ograničenjem, praćenje rezultata i rang listu.
+
+## Funkcionalnosti
+
+### Za korisnike:
+- **Registracija i prijava** - kreiranje naloga i autentifikacija
+- **Pregled kvizova** - filtriranje po kategoriji, težini i pretraživanje
+- **Rješavanje kvizova** - kvizovi sa vremenskim ograničenjem i različitim tipovima pitanja
+- **Rezultati** - pregled vlastitih rezultata sa detaljnim analizama
+- **Rang lista** - pregled najboljih rezultata po kvizovima
+
+### Za admine:
+- **Upravljanje kategorijama** - dodavanje, uređivanje i brisanje kategorija
+- **Upravljanje kvizovima** - kreiranje kvizova sa pitanjima i opcijama
+- **Upravljanje pitanjima** - dodavanje različitih tipova pitanja (single choice, multiple choice, true/false, fill in the blank)
+- **Pregled rezultata** - statistike svih korisnika i njihovih pokušaja
+
+## Korištene tehnologije
+
+### Backend:
+- **ASP.NET Core 9** - web API framework
+- **Entity Framework Core** - ORM za rad sa bazom podataka
+- **SQLite** - baza podataka
+- **BCrypt** - heširanje lozinki
+- **JWT** - autentifikacija i autorizacija
+- **AutoMapper** - mapiranje između entiteta i DTO modela
+
+### Frontend:
+- **React 19** - korisnički interfejs
+- **TypeScript** - tipizirani JavaScript
+- **Vite** - build tool i dev server
+- **Axios** - HTTP klijent za API pozive
+- **React Router** - ruting
+
+## Pokretanje aplikacije
+
+### Backend (API)
+
+```bash
+cd backend
+dotnet restore
+dotnet ef database update
+dotnet run
+```
+
+Backend će biti dostupan na `http://localhost:5211`
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend će biti dostupan na `http://localhost:5173`
+
+### Konfiguracija
+
+Frontend koristi `.env` fajl za konfiguraciju API URL-a:
+
+```env
+VITE_API_BASE_URL=http://localhost:5211
+```
+
+## Admin nalog
+
+Za testiranje admin funkcionalnosti koristite:
+
+```
+Korisničko ime: admin
+Lozinka: Admin123!
+```
+
+## Struktura projekta
+
+```
+KvizHub/
+├── backend/                 # ASP.NET Core API
+│   ├── Controllers/         # API kontroleri
+│   ├── Services/           # Poslovna logika
+│   ├── Repositories/       # Pristup bazi podataka
+│   ├── DTOs/              # Data Transfer Objects
+│   ├── Domain/            # Entiteti
+│   ├── Data/              # DbContext i migracije
+│   ├── Auth/              # JWT servisi
+│   └── Program.cs         # Konfiguracija aplikacije
+├── frontend/               # React aplikacija
+│   ├── src/
+│   │   ├── components/     # React komponente
+│   │   ├── services/       # API servisi
+│   │   ├── models/         # TypeScript tipovi
+│   │   ├── store/          # Context i state
+│   │   └── pages/          # Stranice
+│   └── .env               # Konfiguracija
+└── docs/                   # Dokumentacija
+```
+
+## API primjeri
+
+### Prijava korisnika
+
+```bash
+curl -X POST http://localhost:5211/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"login": "admin", "password": "Admin123!"}'
+```
+
+### Dohvaćanje kvizova
+
+```bash
+curl -X GET "http://localhost:5211/api/quizzes?category=Programiranje&difficulty=Lako"
+```
+
+### Pokretanje kviza
+
+```bash
+curl -X POST http://localhost:5211/api/quizzes/1/attempts \
+  -H "Authorization: Bearer YOUR_JWT_TOKEN"
+```
+
+## Razvoj
+
+### Dodavanje novih funkcionalnosti
+
+1. **Backend**: Dodajte kontroler, servis i repozitorij
+2. **Frontend**: Kreirajte servis u `src/services/` i komponentu
+3. **Baza**: Kreirajte migraciju ako je potrebno
+
+### Testiranje
+
+```bash
+# Backend testovi
+cd backend
+dotnet test
+
+# Frontend testovi
+cd frontend
+npm test
+```
+
+## Licenca
+
+Ovaj projekat je kreiran za edukacijske svrhe.
