@@ -162,3 +162,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- kreirao User i Quiz entitete -->
 
 <!-- dodao osnovne migracije -->
+
+<!-- napravio API kontroler za test -->
