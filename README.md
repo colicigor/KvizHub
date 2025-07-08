@@ -172,3 +172,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao osnovni frontend layout -->
 
 <!-- postavio react router -->
+
+<!-- kreirao prvu komponentu kviza -->
