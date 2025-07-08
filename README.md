@@ -170,3 +170,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio folder strukturu -->
 
 <!-- dodao osnovni frontend layout -->
+
+<!-- postavio react router -->
