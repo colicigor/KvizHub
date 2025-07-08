@@ -166,3 +166,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- napravio API kontroler za test -->
 
 <!-- sredio build skripte -->
+
+<!-- popravio folder strukturu -->
