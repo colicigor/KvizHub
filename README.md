@@ -164,3 +164,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao osnovne migracije -->
 
 <!-- napravio API kontroler za test -->
+
+<!-- sredio build skripte -->
