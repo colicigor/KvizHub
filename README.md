@@ -168,3 +168,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- sredio build skripte -->
 
 <!-- popravio folder strukturu -->
+
+<!-- dodao osnovni frontend layout -->
