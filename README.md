@@ -160,3 +160,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- postavio Entity Framework i SQLite bazu -->
 
 <!-- kreirao User i Quiz entitete -->
+
+<!-- dodao osnovne migracije -->
