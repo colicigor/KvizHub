@@ -180,3 +180,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao jwt autentifikaciju -->
 
 <!-- dodao bcrypt hash za lozinke -->
+
+<!-- napravio login i register endpoint -->
