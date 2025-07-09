@@ -182,3 +182,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao bcrypt hash za lozinke -->
 
 <!-- napravio login i register endpoint -->
+
+<!-- dodao validaciju korisnickih podataka -->
