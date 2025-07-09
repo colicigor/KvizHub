@@ -186,3 +186,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao validaciju korisnickih podataka -->
 
 <!-- popravio bug sa login responseom -->
+
+<!-- dodao auth middleware -->
