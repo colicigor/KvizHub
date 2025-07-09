@@ -184,3 +184,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- napravio login i register endpoint -->
 
 <!-- dodao validaciju korisnickih podataka -->
+
+<!-- popravio bug sa login responseom -->
