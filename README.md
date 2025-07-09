@@ -174,3 +174,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- postavio react router -->
 
 <!-- kreirao prvu komponentu kviza -->
+
+<!-- testirao fetch sa backenda -->
