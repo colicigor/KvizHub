@@ -176,3 +176,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- kreirao prvu komponentu kviza -->
 
 <!-- testirao fetch sa backenda -->
+
+<!-- dodao jwt autentifikaciju -->
