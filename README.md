@@ -178,3 +178,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- testirao fetch sa backenda -->
 
 <!-- dodao jwt autentifikaciju -->
+
+<!-- dodao bcrypt hash za lozinke -->
