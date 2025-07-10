@@ -192,3 +192,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- kreirao frontend login formu -->
 
 <!-- dodao context za autentifikaciju -->
+
+<!-- povezao frontend auth sa backendom -->
