@@ -194,3 +194,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao context za autentifikaciju -->
 
 <!-- povezao frontend auth sa backendom -->
+
+<!-- dodao logout funkcionalnost -->
