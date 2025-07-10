@@ -190,3 +190,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao auth middleware -->
 
 <!-- kreirao frontend login formu -->
+
+<!-- dodao context za autentifikaciju -->
