@@ -196,3 +196,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- povezao frontend auth sa backendom -->
 
 <!-- dodao logout funkcionalnost -->
+
+<!-- popravio refresh token logiku -->
