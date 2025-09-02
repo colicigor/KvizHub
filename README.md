@@ -218,3 +218,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao CRUD za pitanja -->
 
 <!-- dodao odgovore i oznacavanje tacnih -->
+
+<!-- popravio bug sa oznacavanjem tacnih -->
