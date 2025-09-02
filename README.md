@@ -222,3 +222,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa oznacavanjem tacnih -->
 
 <!-- dodao submit kviza i izracunavanje rezultata -->
+
+<!-- napravio prikaz rezultata kviza -->
