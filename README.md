@@ -216,3 +216,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao komponentu za pitanja -->
 
 <!-- dodao CRUD za pitanja -->
+
+<!-- dodao odgovore i oznacavanje tacnih -->
