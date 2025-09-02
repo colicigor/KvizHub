@@ -214,3 +214,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio prikaz kvizova na frontendu -->
 
 <!-- dodao komponentu za pitanja -->
+
+<!-- dodao CRUD za pitanja -->
