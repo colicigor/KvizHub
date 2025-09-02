@@ -212,3 +212,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao listanje svih kvizova -->
 
 <!-- popravio prikaz kvizova na frontendu -->
+
+<!-- dodao komponentu za pitanja -->
