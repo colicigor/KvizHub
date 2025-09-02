@@ -206,3 +206,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- napravio servis za kvizove -->
 
 <!-- dodao kategorije kvizova -->
+
+<!-- dodao tezinu kviza -->
