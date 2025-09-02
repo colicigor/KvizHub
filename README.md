@@ -220,3 +220,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao odgovore i oznacavanje tacnih -->
 
 <!-- popravio bug sa oznacavanjem tacnih -->
+
+<!-- dodao submit kviza i izracunavanje rezultata -->
