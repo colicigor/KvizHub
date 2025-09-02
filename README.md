@@ -202,3 +202,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao kreiranje kvizova -->
 
 <!-- dodao CRUD za kvizove -->
+
+<!-- napravio servis za kvizove -->
