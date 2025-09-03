@@ -232,3 +232,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao prikaz rezultata po korisniku -->
 
 <!-- dodao rang listu -->
+
+<!-- popravio sortiranje rezultata -->
