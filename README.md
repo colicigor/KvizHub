@@ -226,3 +226,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- napravio prikaz rezultata kviza -->
 
 <!-- dodao poene i procenat tacnosti -->
+
+<!-- popravio gresku u racunanju rezultata -->
