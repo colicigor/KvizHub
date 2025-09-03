@@ -228,3 +228,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao poene i procenat tacnosti -->
 
 <!-- popravio gresku u racunanju rezultata -->
+
+<!-- dodao prikaz rezultata po korisniku -->
