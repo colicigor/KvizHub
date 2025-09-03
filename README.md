@@ -230,3 +230,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio gresku u racunanju rezultata -->
 
 <!-- dodao prikaz rezultata po korisniku -->
+
+<!-- dodao rang listu -->
