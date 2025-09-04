@@ -236,3 +236,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio sortiranje rezultata -->
 
 <!-- dodao admin panel -->
+
+<!-- dodao prikaz svih kvizova u adminu -->
