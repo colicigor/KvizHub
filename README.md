@@ -242,3 +242,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao editovanje kvizova -->
 
 <!-- popravio bug sa edit formom -->
+
+<!-- dodao brisanje kvizova -->
