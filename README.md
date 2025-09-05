@@ -254,3 +254,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao error poruke -->
 
 <!-- sredio responsive dizajn -->
+
+<!-- dodao dark mode -->
