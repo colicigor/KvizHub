@@ -252,3 +252,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao loading indikatore -->
 
 <!-- dodao error poruke -->
+
+<!-- sredio responsive dizajn -->
