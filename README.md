@@ -248,3 +248,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao dodavanje novih pitanja u adminu -->
 
 <!-- popravio validaciju formi -->
+
+<!-- dodao loading indikatore -->
