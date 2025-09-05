@@ -250,3 +250,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio validaciju formi -->
 
 <!-- dodao loading indikatore -->
+
+<!-- dodao error poruke -->
