@@ -258,3 +258,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao dark mode -->
 
 <!-- popravio bug sa temom -->
+
+<!-- dodao statuse kviza (aktivan, arhiviran) -->
