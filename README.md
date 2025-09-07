@@ -262,3 +262,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao statuse kviza (aktivan, arhiviran) -->
 
 <!-- dodao search po nazivu kviza -->
+
+<!-- dodao filter po kategoriji i tezini -->
