@@ -264,3 +264,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao search po nazivu kviza -->
 
 <!-- dodao filter po kategoriji i tezini -->
+
+<!-- dodao paginaciju -->
