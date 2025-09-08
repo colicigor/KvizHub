@@ -272,3 +272,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao API servis za rezultate -->
 
 <!-- dodao export rezultata -->
+
+<!-- dodao import kvizova iz JSON fajla -->
