@@ -274,3 +274,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao export rezultata -->
 
 <!-- dodao import kvizova iz JSON fajla -->
+
+<!-- popravio bug sa importom -->
