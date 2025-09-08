@@ -266,3 +266,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao filter po kategoriji i tezini -->
 
 <!-- dodao paginaciju -->
+
+<!-- popravio bug sa paginacijom -->
