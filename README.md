@@ -268,3 +268,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao paginaciju -->
 
 <!-- popravio bug sa paginacijom -->
+
+<!-- dodao API servis za rezultate -->
