@@ -280,3 +280,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao bulk brisanje kvizova -->
 
 <!-- dodao korisnicke profile -->
+
+<!-- dodao upload avatara -->
