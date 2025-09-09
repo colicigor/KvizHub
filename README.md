@@ -288,3 +288,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao edit profila -->
 
 <!-- dodao provjeru email adrese -->
+
+<!-- dodao reset lozinke -->
