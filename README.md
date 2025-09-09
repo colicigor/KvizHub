@@ -300,3 +300,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao email servis -->
 
 <!-- dodao slanje notifikacija korisnicima -->
+
+<!-- popravio bug sa slanjem maila -->
