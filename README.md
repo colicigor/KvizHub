@@ -302,3 +302,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao slanje notifikacija korisnicima -->
 
 <!-- popravio bug sa slanjem maila -->
+
+<!-- dodao ogranicenje pristupa za neregistrovane korisnike -->
