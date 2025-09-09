@@ -294,3 +294,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa resetom -->
 
 <!-- dodao remember me opciju -->
+
+<!-- popravio bug sa cookiejem -->
