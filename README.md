@@ -292,3 +292,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao reset lozinke -->
 
 <!-- popravio bug sa resetom -->
+
+<!-- dodao remember me opciju -->
