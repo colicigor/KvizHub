@@ -308,3 +308,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao role sistem (admin, user) -->
 
 <!-- popravio autorizaciju ruta -->
+
+<!-- dodao admin dashboard -->
