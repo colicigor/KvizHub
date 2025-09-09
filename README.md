@@ -306,3 +306,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao ogranicenje pristupa za neregistrovane korisnike -->
 
 <!-- dodao role sistem (admin, user) -->
+
+<!-- popravio autorizaciju ruta -->
