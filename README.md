@@ -286,3 +286,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio prikaz avatara -->
 
 <!-- dodao edit profila -->
+
+<!-- dodao provjeru email adrese -->
