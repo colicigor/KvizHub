@@ -298,3 +298,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa cookiejem -->
 
 <!-- dodao email servis -->
+
+<!-- dodao slanje notifikacija korisnicima -->
