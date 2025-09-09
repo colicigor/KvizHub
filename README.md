@@ -282,3 +282,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao korisnicke profile -->
 
 <!-- dodao upload avatara -->
+
+<!-- popravio prikaz avatara -->
