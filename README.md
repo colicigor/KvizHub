@@ -310,3 +310,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio autorizaciju ruta -->
 
 <!-- dodao admin dashboard -->
+
+<!-- dodao broj aktivnih kvizova i korisnika -->
