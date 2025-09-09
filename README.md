@@ -304,3 +304,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa slanjem maila -->
 
 <!-- dodao ogranicenje pristupa za neregistrovane korisnike -->
+
+<!-- dodao role sistem (admin, user) -->
