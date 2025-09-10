@@ -328,3 +328,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao test za login i register -->
 
 <!-- dodao testove za kviz servis -->
+
+<!-- popravio testove -->
