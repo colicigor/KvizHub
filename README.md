@@ -316,3 +316,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao osnovne statistike -->
 
 <!-- popravio bug sa racunanjem statistike -->
+
+<!-- dodao logovanje gresaka -->
