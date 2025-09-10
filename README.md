@@ -324,3 +324,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao request logging -->
 
 <!-- dodao basic testove -->
+
+<!-- dodao test za login i register -->
