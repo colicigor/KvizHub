@@ -330,3 +330,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao testove za kviz servis -->
 
 <!-- popravio testove -->
+
+<!-- dodao ci/cd konfiguraciju -->
