@@ -312,3 +312,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao admin dashboard -->
 
 <!-- dodao broj aktivnih kvizova i korisnika -->
+
+<!-- dodao osnovne statistike -->
