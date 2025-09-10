@@ -314,3 +314,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao broj aktivnih kvizova i korisnika -->
 
 <!-- dodao osnovne statistike -->
+
+<!-- popravio bug sa racunanjem statistike -->
