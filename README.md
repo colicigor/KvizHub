@@ -322,3 +322,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao globalni error handler -->
 
 <!-- dodao request logging -->
+
+<!-- dodao basic testove -->
