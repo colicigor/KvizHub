@@ -346,3 +346,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao readme u frontend folder -->
 
 <!-- popravio par tipfelera -->
+
+<!-- dodao code splitting -->
