@@ -358,3 +358,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- sredio eslint konfiguraciju -->
 
 <!-- dodao prettier -->
+
+<!-- dodao form validation -->
