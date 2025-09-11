@@ -352,3 +352,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao lazy loading -->
 
 <!-- dodao optimizaciju builda -->
+
+<!-- popravio warninge u reactu -->
