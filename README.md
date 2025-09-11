@@ -334,3 +334,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao ci/cd konfiguraciju -->
 
 <!-- popravio bug sa deployem -->
+
+<!-- dodao dokumentaciju api ruta -->
