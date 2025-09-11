@@ -362,3 +362,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao form validation -->
 
 <!-- popravio bug sa formom -->
+
+<!-- dodao placeholder pitanja -->
