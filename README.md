@@ -350,3 +350,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao code splitting -->
 
 <!-- dodao lazy loading -->
+
+<!-- dodao optimizaciju builda -->
