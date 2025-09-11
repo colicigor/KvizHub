@@ -344,3 +344,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao readme u backend folder -->
 
 <!-- dodao readme u frontend folder -->
+
+<!-- popravio par tipfelera -->
