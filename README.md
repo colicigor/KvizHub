@@ -360,3 +360,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao prettier -->
 
 <!-- dodao form validation -->
+
+<!-- popravio bug sa formom -->
