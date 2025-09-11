@@ -356,3 +356,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio warninge u reactu -->
 
 <!-- sredio eslint konfiguraciju -->
+
+<!-- dodao prettier -->
