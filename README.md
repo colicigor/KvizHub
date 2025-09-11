@@ -340,3 +340,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao swagger -->
 
 <!-- popravio bug sa dokumentacijom -->
+
+<!-- dodao readme u backend folder -->
