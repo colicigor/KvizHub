@@ -348,3 +348,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio par tipfelera -->
 
 <!-- dodao code splitting -->
+
+<!-- dodao lazy loading -->
