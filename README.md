@@ -354,3 +354,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao optimizaciju builda -->
 
 <!-- popravio warninge u reactu -->
+
+<!-- sredio eslint konfiguraciju -->
