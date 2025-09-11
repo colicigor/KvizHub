@@ -342,3 +342,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa dokumentacijom -->
 
 <!-- dodao readme u backend folder -->
+
+<!-- dodao readme u frontend folder -->
