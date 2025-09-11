@@ -338,3 +338,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao dokumentaciju api ruta -->
 
 <!-- dodao swagger -->
+
+<!-- popravio bug sa dokumentacijom -->
