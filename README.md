@@ -368,3 +368,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao seed data za test kvizove -->
 
 <!-- popravio bug u seed podacima -->
+
+<!-- dodao timer u kvizu -->
