@@ -380,3 +380,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao offline cache -->
 
 <!-- dodao service worker -->
+
+<!-- popravio bug sa cacheom -->
