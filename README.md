@@ -378,3 +378,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao keyboard shortcut za submit -->
 
 <!-- dodao offline cache -->
+
+<!-- dodao service worker -->
