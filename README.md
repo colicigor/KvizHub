@@ -366,3 +366,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao placeholder pitanja -->
 
 <!-- dodao seed data za test kvizove -->
+
+<!-- popravio bug u seed podacima -->
