@@ -372,3 +372,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao timer u kvizu -->
 
 <!-- popravio bug sa timeoutom -->
+
+<!-- dodao rezultat u realnom vremenu -->
