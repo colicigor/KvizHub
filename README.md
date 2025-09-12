@@ -374,3 +374,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa timeoutom -->
 
 <!-- dodao rezultat u realnom vremenu -->
+
+<!-- dodao keyboard shortcut za submit -->
