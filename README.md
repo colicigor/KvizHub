@@ -376,3 +376,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao rezultat u realnom vremenu -->
 
 <!-- dodao keyboard shortcut za submit -->
+
+<!-- dodao offline cache -->
