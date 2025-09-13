@@ -384,3 +384,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa cacheom -->
 
 <!-- dodao performance optimizacije -->
+
+<!-- popravio memorijsko curenje -->
