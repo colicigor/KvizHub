@@ -382,3 +382,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao service worker -->
 
 <!-- popravio bug sa cacheom -->
+
+<!-- dodao performance optimizacije -->
