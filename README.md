@@ -386,3 +386,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao performance optimizacije -->
 
 <!-- popravio memorijsko curenje -->
+
+<!-- dodao git hook pre-commit lint -->
