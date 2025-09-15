@@ -394,3 +394,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao environment varijable -->
 
 <!-- popravio bug sa .env fajlom -->
+
+<!-- dodao dockerfile -->
