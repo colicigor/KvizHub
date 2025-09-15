@@ -392,3 +392,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio build skripte -->
 
 <!-- dodao environment varijable -->
+
+<!-- popravio bug sa .env fajlom -->
