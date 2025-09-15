@@ -390,3 +390,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao git hook pre-commit lint -->
 
 <!-- popravio build skripte -->
+
+<!-- dodao environment varijable -->
