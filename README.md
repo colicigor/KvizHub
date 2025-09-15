@@ -398,3 +398,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao dockerfile -->
 
 <!-- dodao docker-compose -->
+
+<!-- popravio docker network -->
