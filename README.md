@@ -396,3 +396,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa .env fajlom -->
 
 <!-- dodao dockerfile -->
+
+<!-- dodao docker-compose -->
