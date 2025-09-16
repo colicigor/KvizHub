@@ -400,3 +400,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao docker-compose -->
 
 <!-- popravio docker network -->
+
+<!-- dodao backup skriptu za bazu -->
