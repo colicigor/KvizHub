@@ -402,3 +402,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio docker network -->
 
 <!-- dodao backup skriptu za bazu -->
+
+<!-- popravio backup gresku -->
