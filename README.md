@@ -414,3 +414,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao log rotaciju -->
 
 <!-- dodao request id za tracing -->
+
+<!-- dodao audit log -->
