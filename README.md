@@ -406,3 +406,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio backup gresku -->
 
 <!-- dodao monitoring endpoint -->
+
+<!-- dodao healthcheck -->
