@@ -404,3 +404,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao backup skriptu za bazu -->
 
 <!-- popravio backup gresku -->
+
+<!-- dodao monitoring endpoint -->
