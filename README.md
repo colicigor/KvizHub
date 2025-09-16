@@ -410,3 +410,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao healthcheck -->
 
 <!-- popravio bug sa healthcheckom -->
+
+<!-- dodao log rotaciju -->
