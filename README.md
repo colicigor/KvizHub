@@ -416,3 +416,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao request id za tracing -->
 
 <!-- dodao audit log -->
+
+<!-- popravio bug sa audit logom -->
