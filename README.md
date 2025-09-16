@@ -412,3 +412,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa healthcheckom -->
 
 <!-- dodao log rotaciju -->
+
+<!-- dodao request id za tracing -->
