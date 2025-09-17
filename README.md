@@ -422,3 +422,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao cleanup skriptu -->
 
 <!-- sredio finalnu verziju aplikacije -->
+
+<!-- popravio sitne greske prije prezentacije -->
