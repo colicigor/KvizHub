@@ -420,3 +420,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- popravio bug sa audit logom -->
 
 <!-- dodao cleanup skriptu -->
+
+<!-- sredio finalnu verziju aplikacije -->
