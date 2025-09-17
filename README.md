@@ -418,3 +418,5 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- dodao audit log -->
 
 <!-- popravio bug sa audit logom -->
+
+<!-- dodao cleanup skriptu -->
