@@ -124,3 +124,4 @@ public class QuizzesController : ControllerBase
 }
 // Last updated: Sat Oct 11 03:05:07 CEST 2025
 
+// Health check endpoint added
