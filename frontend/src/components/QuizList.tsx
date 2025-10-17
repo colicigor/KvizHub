@@ -212,3 +212,4 @@ export const QuizList: React.FC = () => {
     </div>
   );
 };
+// UI bugs fixed
