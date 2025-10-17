@@ -424,3 +424,4 @@ Ovaj projekat je kreiran za edukacijske svrhe.
 <!-- sredio finalnu verziju aplikacije -->
 
 <!-- popravio sitne greske prije prezentacije -->
+# KvizHub - Final Update
