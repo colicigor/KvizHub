@@ -269,3 +269,4 @@ static async Task SeedDataAsync(KvizHubDbContext context)
     context.Options.AddRange(histQ1Options.Concat(histQ2Options).Concat(histQ3Options).Concat(histQ4Options));
     await context.SaveChangesAsync();
 }
+<!-- Final cleanup completed -->
