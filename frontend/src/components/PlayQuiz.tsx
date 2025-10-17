@@ -256,4 +256,4 @@ export const PlayQuiz: React.FC = () => {
       </form>
     </div>
   );
-};
+};// Final loading and error states added
