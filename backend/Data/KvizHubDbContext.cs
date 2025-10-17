@@ -110,3 +110,4 @@ public class KvizHubDbContext : DbContext
         });
     }
 }
+// EF migrations and seed data updated
